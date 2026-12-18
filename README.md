@@ -4,7 +4,6 @@
   ### c1tymorgu3
 
   I take software apart. Sometimes to fix it, sometimes to see what it hides.<br>
-  İstanbul, Türkiye
 </div>
 
 ---
