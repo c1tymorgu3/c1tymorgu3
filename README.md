@@ -9,13 +9,13 @@
 
 ---
 
-**Left behind.** [TRT Çocuk Yarışçı](https://github.com/c1tymorgu3/yarisci-arazi)
-is a 2009 children's racing game I dug out of the ruins and dragged, blinking,
-onto hardware its authors never saw. Its carousel had been doing several hundred
-RPM for seventeen years because the spin was tied to frame count instead of time.
-Enter never worked on the vehicle screen: the listener sat inside `FixedUpdate`,
-where it had no business being. Both are fixed now. The decompiled source is
-public, which is the whole point of dragging it out.
+**In the backpack.** [fivem-spoofer-teardown](https://github.com/c1tymorgu3/fivem-spoofer-teardown)
+is a look under the WinLicense wrapper of a "FiveM / RedM Spoofer" that carries a
+validly signed 2013 Intel driver around as a kernel read/write bootstrap. I built a
+fake RedCore server that speaks its P-256 ECDH and AES-CBC handshake, watched the
+client complete it and draw the authenticated screen, and mapped the injection
+packets along the way. Hashes, raw traces and the awkward parts are public; the
+exploit code stays offline.
 
 **Not searchable.** [Telegram Vault](https://github.com/c1tymorgu3/telegram-vault)
 started as a logging exercise and turned into an archive you can question. Every
